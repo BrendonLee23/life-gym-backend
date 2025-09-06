@@ -1,0 +1,5 @@
+- Dependency inversion: use providers (PrismaService) in modules.
+- Single responsibility: controllers apenas delegam; services contém lógica.
+- Open/closed: serviços podem ser estendidos.
+- Interface segregation: criar interfaces DTO e repositories caso precise trocar Prisma por outro.
+- Testes: mocks para Prisma (MSW ou jest mocks).
